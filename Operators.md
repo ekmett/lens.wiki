@@ -29,7 +29,7 @@ Operators
 </tr>
 <tr>
   <td>
-      <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:views"><code>views</code></a>      
+      <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:views"><code>views</code></a>
   </td>
   <td/>
   <td>
@@ -54,8 +54,8 @@ Operators
 <tr>
   <td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:set">
-        <code>set</code></a> 
-      / 
+        <code>set</code></a>
+      /
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:.-126-">
         <code>.~</code></a>
   </td>
@@ -65,8 +65,8 @@ Operators
   </td>
   <td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:assign">
-        <code>assign</code></a> 
-      / 
+        <code>assign</code></a>
+      /
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:.-61-">
         <code>.=</code></a>
   </td>
@@ -74,7 +74,7 @@ Operators
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:-60-.-61-">
         <code>&lt;.=</code></a>
   </td>
-  <td>Replace target(s) with value.       
+  <td>Replace target(s) with value.
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--60-.-126-">
         <code> &lt;&lt;.~</code> </a> and
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--60-.-61-">
@@ -87,7 +87,7 @@ Operators
   <td><a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--37--126-"><code>&lt;%~</code></td>
   <td><a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:-37--61-"><code>%=</code></a></td>
   <td><a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--37--61-"><code>&lt;%=</code></td>
-  <td>Replace target(s) by applying function. 
+  <td>Replace target(s) by applying function.
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--60--37--126-">
         <code>&lt;&lt;%~</code></a> and
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-60--60--37--61-">
@@ -99,7 +99,7 @@ Operators
   <td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:setting">
         <code>setting</code></a>
-      , 
+      ,
       <a href="http://ekmett.github.io/lens/Data-Data-Lens.html#v:upon">
         <code>upon</code></a>
   </td>
@@ -114,14 +114,14 @@ Operators
 </tr>
 <tr>
   <td>
-      <code>id</code> / 
+      <code>id</code> /
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-37--37--126-"><code>%%~</code></a> /
-      <a href="http://ekmett.github.io/lens/Control-Lens-Traversal.html#v:traverseOf"> 
-        <code> traverseOf </code></a> 
+      <a href="http://ekmett.github.io/lens/Control-Lens-Traversal.html#v:traverseOf">
+        <code> traverseOf </code></a>
       </td>
   <td/><td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Lens.html#v:-37--37--61-">
-        <code>%%=</code></a>   
+        <code>%%=</code></a>
   </td><td/>
   <td>Update target(s) with an Applicative or auxiliary result.<br/>
   </td>
@@ -151,7 +151,7 @@ Operators
 <tr>
   <td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Fold.html#v:preview">
-        <code>preview</code></a>  / 
+        <code>preview</code></a>  /
       <a href="http://ekmett.github.io/lens/Control-Lens-Fold.html#v:-94--63-">
         <code>^?</code></a> /
       <a href="http://ekmett.github.io/lens/Control-Lens-Fold.html#v:firstOf">
@@ -169,7 +169,7 @@ Operators
 <tr>
   <td>
       <a href="http://ekmett.github.io/lens/Control-Lens-Prism.html#v:previews">
-        <code>previews</code></a> 
+        <code>previews</code></a>
   </td>
   <td/>
   <td>
@@ -199,16 +199,16 @@ Operators
 
 <tr>
   <td>
-    <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:iview"><code>iview</code></a> / 
+    <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:iview"><code>iview</code></a> /
     <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:-94--64-."><code>^@.</code></a>
   </td>
   <td>
-    
+
   </td>
   <td> <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:iuse"><code>iuse</code></a>
   </td>
 
-  <td> 
+  <td>
   </td>
   <td>
     View the index and value of an IndexedGetter or IndexedLens.
@@ -219,15 +219,15 @@ Operators
 <tr>
   <td>
     <a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:iviews">
-      <code>iviews</code></a> 
+      <code>iviews</code></a>
   </td>
   <td>
-    
+
   </td>
   <td><a href="http://ekmett.github.io/lens/Control-Lens-Getter.html#v:iuses"><code>iuses</code></a>
   </td>
 
-  <td> 
+  <td>
   </td>
   <td>    View a function of the index and value of an IndexedGetter into the current environment.
 </td>
@@ -238,17 +238,17 @@ Operators
 
 <tr>
   <td>
-    <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:iset"><code>iset</code></a> / 
+    <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:iset"><code>iset</code></a> /
     <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:.-64--126-"><code>.@~</code></a>
   </td>
   <td>
-    
+
   </td>
   <td>
     <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:.-64--61-"><code>.@=</code></a>
   </td>
   <td>
-    
+
   </td>
   <td>Set target(s) with access to the index.</td>
 </tr>
@@ -256,7 +256,7 @@ Operators
 <tr>
   <td>
     <a href="http://ekmett.github.io/lens/Control-Lens-Setter.html#v:iover">
-      <code>iover</code></a> / 
+      <code>iover</code></a> /
     <a href="http://ekmett.github.io/lens/Control-Lens-Operators.html#v:-37--64--126-">
       <code>%@~</code></a>
   </td>
@@ -277,9 +277,9 @@ Operators
 <tr>
   <td>
     <a href="http://ekmett.github.io/lens/Control-Lens-Indexed.html#v:withIndex">
-      <code>withIndex</code></a>, 
+      <code>withIndex</code></a>,
     <a href="http://ekmett.github.io/lens/Control-Lens-IndexedTraversal.html#v:itraverseOf">
-      <code>itraverseOf</code></a>, 
+      <code>itraverseOf</code></a>,
     <a href="http://ekmett.github.io/lens/Control-Lens-Operators.html#v:-37--37--64--126-">
       <code>%%@~</code></a>
   </td>
